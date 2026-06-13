@@ -5,6 +5,7 @@ services:
       POSTGRES_USER: marksuser
       POSTGRES_PASSWORD: markspass
       POSTGRES_DB: marksdb
+
     ports:
       - "5433:5432" #Port 5432(psql) has been occupied on my laptop
 
@@ -45,3 +46,4 @@ services:
 
 volumes:
   postgres_data:
+
